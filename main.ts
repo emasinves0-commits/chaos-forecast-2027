@@ -1,19 +1,20 @@
-// The 2027 Chaos Forecast Open — make.fun entry (rescue-2 build).
+// The 2027 Chaos Forecast Open — make.fun entry (finisher build, 7 Des 2026).
 // Emits one forecast line (<=140 chars) into $MAKEFUN_OUTPUT_DIR/entry.txt,
 // falling back to /output/entry.txt when the env var is unset.
 //
-// Craft note: the field's winning mechanism is a price that moves DURING
-// the act (eggs +9% since you walked in; bus fare 41->58 mid-ride). This
-// entry keeps that mechanism but moves it into a fresh arena the flooded
-// grocery queue never touches — a dentist's chair, where the filling is
-// repriced between sitting down and rinsing, and the shrug ("Open wider —
-// the rate moved") names the crisis in five words.
+// Craft note: the field's strongest line (L3, pawnshop "214 wedding rings")
+// wins as a document — a countable inventory of distress collateral plus a
+// clerk's shrug that implies scale without stating it. Mid-act repricing
+// lines (dentist/barber) lost to it as gag/absurdism. This entry attacks
+// that mechanism in a fresh arena: a repossession lot, where the distress
+// inventory is 312 cars with child seats still buckled in, and the shrug
+// names the credit mechanism outright — the bank's claim stops at the car.
 
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
-// dentist6 line: mid-drill jump + mouth-full helplessness (beat dentist3 2-0).
+// repo4 line: beat L3 2-0, L1 2-0, flat control 2-0 in GLM duels.
 const forecastLine =
-  "In 2027 my filling jumps $40 to $115 mid-drill; mouth full, I can't protest, and the dentist shrugs: 'Open wider — the rate moved.'";
+  "March 2027: the repo lot holds 312 cars, child seats still buckled in; the driver says, 'The bank takes the car. Nobody takes the seat.'";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });

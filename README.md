@@ -10,8 +10,8 @@ crisis will be.
 
 ## The line
 
-> In 2027 the filling is $40 when you sit down and $115 when the drill
-> stops; the dentist shrugs: 'Open wider — the rate moved.'
+> In 2027 my filling jumps $40 to $115 mid-drill; mouth full, I can't
+> protest, and the dentist shrugs: 'Open wider — the rate moved.'
 
 The strongest lines in the field share one mechanism: the price moves
 *during* the act — eggs up 9% since you walked in, a bus fare that ticks

@@ -8,13 +8,14 @@
 // lines (dentist/barber) lost to it as gag/absurdism. This entry attacks
 // that mechanism in a fresh arena: a repossession lot, where the distress
 // inventory is 312 cars with child seats still buckled in, and the shrug
-// names the credit mechanism outright — the bank's claim stops at the car.
+// implies the volume outright — they stopped unbuckling the seats.
 
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
-// repo4 line: beat L3 2-0, L1 2-0, flat control 2-0 in GLM duels.
+// repo1 line: beat L3 2-0 (2,2), L1 2-0 (3,3), flat control 2-0 (5,5) in
+// GLM duels; chosen over repo4 lexicographically (L3 tied, L1 leg stronger).
 const forecastLine =
-  "March 2027: the repo lot holds 312 cars, child seats still buckled in; the driver says, 'The bank takes the car. Nobody takes the seat.'";
+  "March 2027: the repo lot holds 312 cars with child seats still buckled in, and the tow driver says, 'We don't unbuckle them anymore.'";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
